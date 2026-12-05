@@ -644,7 +644,7 @@ def randc():
 def clear():
     os.system("clear")
 
-logo=("""[green1]
+logo=(r"""[green1]
   ______                     _____ __             __      
  /_  __/___  ____  __  __   / ___// /_____ ______/ /__    
   / / / __ \/ __ \/ / / /   \__ \/ __/ __ `/ ___/ //_/    
@@ -653,11 +653,9 @@ logo=("""[green1]
                 /____/
     ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
     ┃ TOOLS NAME => Auto FB Account          ┃
-    ┃ OWNER NAME => Tony Stark               ┃
-    ┃ CLONE SYS  => DATA , WIFI              ┃
-    ┃ WHATS APP  => +19162457630             ┃
-    ┃ TELEGRAM   => @CyberRowX               ┃
-    ┃      PLEASE DON'T UES A RONG WORK      ┃
+    ┃ OWNER NAME => Lucas Owner              ┃
+    ┃ CLONE SYS  => DATA , WIFI              ┃          
+    ┃      EVIL TOOL.                        ┃
     ┗━━━━━━━━━━━━━━━━━[bold red] ● [bright_yellow]● [green1]● ━━━━━━━━━━━━━━━━┛
 """)
 ll=str([hari,tanggal])
