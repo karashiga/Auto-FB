@@ -9,7 +9,7 @@ pip install 'fake_useragent'
 ```
 # Install Command
 ```
-git clone https://github.com/CyberRowX/Auto-FB
+git clone https://github.com/karashiga/Auto-FB
 cd Auto-FB
 git pull
 python a.py
